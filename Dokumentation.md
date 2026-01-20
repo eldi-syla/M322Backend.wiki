@@ -9,7 +9,7 @@ Basierend auf der Analyse haben wir zentrale Klassenkandidaten identifiziert. Da
 Jede Klasse übernimmt eine klar abgegrenzte Verantwortung. So ist die User-Klasse für benutzerspezifische Daten zuständig, während die Comment-Klasse Inhalte repräsentiert, welche von Benutzern erstellt werden. Diese klare Trennung unterstützt die Wartbarkeit und Verständlichkeit des Codes.
 
 ## Strukturierung und Abstraktion
-Zur besseren Strukturierung des Projekts haben wir Abstraktion eingesetzt, indem wir fachliche Logik, Datenzugriff und Schnittstellen voneinander getrennt haben. Dadurch vermeiden wir enge Kopplungen und schaffen eine saubere Grundlage für spätere Erweiterungen des Backends.
+Zur besseren Strukturierung des Projekts haben wir Abstraktion eingesetzt, indem wir fachliche Logik, Datenzugriff und Schnittstellen voneinander getrennt haben. 
 
 # 2. Objektorientiert modellieren
 
@@ -39,12 +39,12 @@ Die Objekte interagieren über klar definierte Methoden miteinander. Die Logik i
 ## Einsatz objektorientierter Konzepte
 In unserem Backend nutzen wir objektorientierte Konzepte wie Kapselung und Abstraktion. Die Struktur des Codes ist so aufgebaut, dass Erweiterungen möglich sind und bestehende Funktionalitäten nicht unnötig angepasst werden müssen.
 ## Bewertung der Vererbung und Polymorphie
-In der aktuellen Version des Backends wird bewusst auf komplexe Vererbungshierarchien verzichtet, da die vorhandenen fachlichen Konzepte dies nicht zwingend erfordern. Stattdessen liegt der Fokus auf einer klaren und verständlichen Struktur mit eindeutig abgegrenzten Klassen.
+In der aktuellen Version des Backends wird bewusst auf komplexe Vererbungen verzichtet. Stattdessen liegt der Fokus auf einer klaren und verständlichen Struktur mit eindeutig abgegrenzten Klassen.
 
 # 5. Qualitätssicherung durch Code-Konventionen und Reviews (E1)
 
 ## Ziel der Qualitätssicherung
-Die Qualitätssicherung dient dazu, die korrekte, stabile und sichere Funktion des Backends systematisch zu überprüfen. Ziel ist es sicherzustellen, dass sowohl erfolgreiche Abläufe als auch Fehler- und Sicherheitsfälle korrekt behandelt werden und das Backend konsistent reagiert.
+Die Qualitätssicherung dient dazu, die korrekte, stabile und sichere Funktion des Backends systematisch zu überprüfen. Ziel ist es sicherzustellen, dass sowohl erfolgreiche Abläufe als auch Fehler und Sicherheitsfälle korrekt behandelt werden und das Backend konsistent reagiert.
 Die Überprüfung erfolgte durch strukturierte Tests der REST-API, um die Funktionalität nachvollziehbar zu validieren.
 
 ## Durchführung der Tests
