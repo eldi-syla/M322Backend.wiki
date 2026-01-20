@@ -35,7 +35,7 @@ In unserem Backend haben wir ein Modell erstellt, das gut zeigt, wie Benutzer un
 Ein Benutzer kann zum Beispiel mehrere Kommentare schreiben. Diese Beziehungen haben wir bewusst so geplant, dass sie logisch und realistisch sind.
 Wir haben darauf geachtet, dass die Daten übersichtlich bleiben und gut zusammenpassen.
 
-## Berücksichtigung architektonischer Aspekte
+## Berücksichtigung Aspekte
 
 Beim Modellieren haben wir das Backend in verschiedene Schichten aufgeteilt.
 Es gibt eine Controller-Schicht für Anfragen, eine Service-Schicht für die Logik und eine Repository-Schicht für die Daten.
