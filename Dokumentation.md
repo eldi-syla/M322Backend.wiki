@@ -1,15 +1,20 @@
 # 1. Objektorientiertes Design erstellen
 
 ## Analyse der Projektidee und Anforderungen
-Zu Beginn unseres Projekts haben wir uns bewusst für die Entwicklung eines frei gewählten Backends entschieden. Ziel war es, eine serverseitige Applikation zu entwickeln, welche Benutzer sowie benutzergenerierte Inhalte verwaltet. Dabei standen Aspekte wie klare Datenstrukturen, Erweiterbarkeit und saubere Trennung der Verantwortlichkeiten im Vordergrund.
-Wir haben die funktionalen Anforderungen analysiert und daraus abgeleitet, welche fachlichen Konzepte im Backend benötigt werden. Diese Analyse bildete die Grundlage für das objektorientierte Design des Systems.
+
+Am Anfang unseres Projekts haben wir entschieden, ein eigenes Backend zu machen. Das Ziel war, eine Anwendung zu bauen, die Benutzer und ihre Inhalte verwaltet.
+Wir haben uns überlegt, was das Backend alles können soll und welche Funktionen wichtig sind. Dabei war uns wichtig, dass alles übersichtlich bleibt und später erweitert werden kann. Diese Überlegungen haben uns geholfen, das Projekt gut zu planen.
 
 ## Ableitung von Klassenkandidaten
-Basierend auf der Analyse haben wir zentrale Klassenkandidaten identifiziert. Dazu gehören insbesondere die Klassen User und Comment, welche die Kernfunktionalität unseres Backends abbilden. Ergänzend wurden Service-, Repository- und DTO-Klassen definiert, um die Aufgaben klar zu strukturieren.
-Jede Klasse übernimmt eine klar abgegrenzte Verantwortung. So ist die User-Klasse für benutzerspezifische Daten zuständig, während die Comment-Klasse Inhalte repräsentiert, welche von Benutzern erstellt werden. Diese klare Trennung unterstützt die Wartbarkeit und Verständlichkeit des Codes.
+
+Nach der Analyse haben wir überlegt, welche Klassen wir brauchen. Die wichtigsten Klassen sind User und Comment.
+Die User-Klasse speichert Informationen über die Benutzer. Die Comment-Klasse speichert Kommentare, die von Benutzern erstellt werden.
+Zusätzlich gibt es weitere Klassen, die im Hintergrund helfen, zum Beispiel für das Speichern von Daten oder für die Verarbeitung von Anfragen. Jede Klasse hat dabei eine eigene Aufgabe.
 
 ## Strukturierung und Abstraktion
-Zur besseren Strukturierung des Projekts haben wir Abstraktion eingesetzt, indem wir fachliche Logik, Datenzugriff und Schnittstellen voneinander getrennt haben. 
+
+Damit der Code übersichtlich bleibt, haben wir das Projekt in verschiedene Bereiche aufgeteilt.
+Die Logik, der Zugriff auf die Daten und die Schnittstellen sind voneinander getrennt. So ist der Code einfacher zu verstehen und leichter zu verbessern oder zu erweitern.
 
 # 2. Objektorientiert modellieren
 
@@ -24,20 +29,29 @@ Während der Umsetzung haben wir unser Modell laufend überprüft und verbessert
 
 # 3. Objektorientiert implementieren
 
-## Umsetzung der Klassen
-Die modellierten Klassen wurden objektorientiert mit Java umgesetzt. Konstruktoren, Methoden und Attribute wurden so definiert, dass sie die jeweilige Verantwortung der Klasse widerspiegeln. Die Implementierung orientiert sich eng am zuvor erstellten Modell.
+## Modellierung des objektorientierten Modells
 
-## Delegation und Schichtenprinzip
-Ein zentrales Element unseres Backends ist die Delegation von Verantwortlichkeiten. Die Controller sind ausschliesslich für die Verarbeitung von HTTP-Anfragen zuständig. Die Geschäftslogik ist in Service-Klassen ausgelagert, während die Repositories den Datenzugriff übernehmen.
-Diese klare Aufteilung verbessert die Lesbarkeit des Codes und erleichtert das Testen einzelner Komponenten.
+In unserem Backend haben wir ein Modell erstellt, das gut zeigt, wie Benutzer und Kommentare zusammenhängen.
+Ein Benutzer kann zum Beispiel mehrere Kommentare schreiben. Diese Beziehungen haben wir bewusst so geplant, dass sie logisch und realistisch sind.
+Wir haben darauf geachtet, dass die Daten übersichtlich bleiben und gut zusammenpassen.
 
-## Interaktion der Objekte
-Die Objekte interagieren über klar definierte Methoden miteinander. Die Logik ist nicht zentral gebuendelt, sondern sinnvoll auf die entsprechenden Klassen verteilt. Dadurch entsteht ein gut strukturiertes Zusammenspiel der Objekte.
+## Berücksichtigung architektonischer Aspekte
+
+Beim Modellieren haben wir das Backend in verschiedene Schichten aufgeteilt.
+Es gibt eine Controller-Schicht für Anfragen, eine Service-Schicht für die Logik und eine Repository-Schicht für die Daten.
+Diese Aufteilung hilft dabei, den Code besser zu verstehen und einfacher zu ändern, ohne alles neu machen zu müssen.
+
+## Kritische Betrachtung des Modells
+
+Während der Arbeit haben wir unser Modell immer wieder angeschaut und verbessert.
+Damit nicht alle internen Daten direkt nach aussen sichtbar sind, benutzen wir DTOs.
+So bleibt die Schnittstelle stabil, auch wenn wir im Hintergrund etwas am Code ändern.
 
 # 4. Vererbung und Polymorphie 
 
 ## Einsatz objektorientierter Konzepte
-In unserem Backend nutzen wir objektorientierte Konzepte wie Kapselung und Abstraktion. Die Struktur des Codes ist so aufgebaut, dass Erweiterungen möglich sind und bestehende Funktionalitäten nicht unnötig angepasst werden müssen.
+In unserem Backend nutzen wir objektorientierte Konzepte wie Abstraktion. Die Struktur des Codes ist so aufgebaut, dass Erweiterungen möglich sind und bestehende Funktionalitäten nicht unnötig angepasst werden müssen.
+
 ## Bewertung der Vererbung und Polymorphie
 In der aktuellen Version des Backends wird bewusst auf komplexe Vererbungen verzichtet. Stattdessen liegt der Fokus auf einer klaren und verständlichen Struktur mit eindeutig abgegrenzten Klassen.
 
